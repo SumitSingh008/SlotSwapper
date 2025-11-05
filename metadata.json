@@ -1,0 +1,5 @@
+{
+  "name": "SlotSwapper",
+  "description": "A peer-to-peer time-slot scheduling application where users can mark their busy slots as swappable and exchange them with other users.",
+  "requestFramePermissions": []
+}
